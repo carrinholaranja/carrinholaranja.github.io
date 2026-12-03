@@ -1,0 +1,35 @@
+/* Páginas pós-compra (upsell/downsell da Kiwify) — mesmo visual do site */
+:root{ --preto:#0A0A0F; --preto2:#14141C; --borda:#2A2A3A; --texto:#F2F2F7; --suave:#A3A3B8;
+  --rosa:#FE2C55; --ciano:#25F4EE; --laranja:#FF6B00; --amarelo:#FFE600; --verde:#18C08F }
+*{ box-sizing:border-box; margin:0; padding:0 }
+body{ font-family:"Inter",system-ui,-apple-system,sans-serif; color:var(--texto); line-height:1.55; -webkit-font-smoothing:antialiased; min-height:100vh;
+  background:radial-gradient(circle at 85% 4%,rgba(254,44,85,.42),transparent 38%),radial-gradient(circle at 0 50%,rgba(37,244,238,.18),transparent 40%),radial-gradient(circle at 80% 100%,rgba(255,107,0,.4),transparent 48%),var(--preto) }
+.wrap{ max-width:520px; margin:0 auto; padding:18px 20px 48px }
+.marca{ display:flex; align-items:center; gap:10px; font-weight:800; font-size:14px; color:#C9C9D9; margin-bottom:14px }
+.marca img{ width:32px; height:32px; border-radius:50% }
+.passos{ display:flex; gap:6px; margin-bottom:12px }
+.passos span{ flex:1; text-align:center; font-size:11.5px; font-weight:800; padding:7px 4px; border-radius:99px; background:#1B1B26; color:var(--suave) }
+.passos .ok{ background:rgba(24,192,143,.18); color:#5FE3B9 } .passos .on{ background:var(--laranja); color:#fff }
+.aviso-topo{ background:rgba(255,230,0,.1); border:1px solid rgba(255,230,0,.35); color:#FFF3A3; font-size:14px; border-radius:12px; padding:10px 12px; margin-bottom:22px }
+.kicker{ font-size:12px; font-weight:900; letter-spacing:2.2px; text-transform:uppercase; color:var(--ciano); margin-bottom:8px }
+h1{ font-size:clamp(28px,8.4vw,38px); line-height:1.04; font-weight:900; letter-spacing:-.8px; margin-bottom:12px }
+.hl{ background:var(--amarelo); color:var(--preto); padding:0 7px; border-radius:8px; -webkit-box-decoration-break:clone; box-decoration-break:clone }
+.lead{ font-size:17px; color:#E4E4EE; margin-bottom:18px }
+.card{ background:rgba(20,20,28,.92); border:1px solid var(--borda); border-radius:16px; padding:16px 18px; margin:14px 0 }
+.card h2{ font-size:17px; font-weight:900; margin-bottom:8px }
+ul.check{ list-style:none } ul.check li{ position:relative; padding-left:28px; margin:9px 0; font-size:15.5px; color:#DADAE6 }
+ul.check li::before{ content:"✓"; position:absolute; left:0; top:1px; width:20px; height:20px; border-radius:50%; background:var(--verde); color:#04140E; font-weight:900; font-size:12px; display:flex; align-items:center; justify-content:center }
+ul.check li b{ color:#fff }
+.preco{ text-align:center; margin:22px 0 10px }
+.preco .de{ color:var(--suave); font-size:14px }
+.preco .valor{ font-size:52px; font-weight:900; line-height:1; letter-spacing:-1.5px }
+.preco .valor small{ font-size:22px; vertical-align:18px; margin-right:4px } .preco .valor span{ font-size:20px; letter-spacing:0 }
+.preco .sub{ color:var(--suave); font-size:13.5px; margin-top:6px }
+.btn{ display:block; width:100%; border:0; cursor:pointer; font-family:inherit; text-align:center; padding:19px 18px; border-radius:16px; background:var(--laranja); color:#fff;
+  font-weight:900; font-size:18px; line-height:1.25; box-shadow:0 6px 0 #B34700,0 14px 30px rgba(255,107,0,.35) }
+.btn:active{ transform:translateY(3px); box-shadow:0 3px 0 #B34700 }
+.recusar{ display:block; text-align:center; margin:18px 0 6px; color:var(--suave); font-size:14px; text-decoration:underline; cursor:pointer }
+.mini{ font-size:13px; color:var(--suave); text-align:center; margin:10px 0 }
+.aviso{ text-align:center; color:var(--suave); padding:14px; border:1px dashed var(--borda); border-radius:12px }
+.depo{ font-size:14px; color:#C9C9D9; border-left:3px solid var(--laranja); padding-left:12px; margin:14px 0 }
+footer{ margin-top:34px; font-size:12px; color:#7C7C92; text-align:center } footer a{ color:#9A9AB2 }
